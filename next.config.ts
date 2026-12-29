@@ -5,6 +5,7 @@ import type { Options } from "rehype-pretty-code";
 const nextConfig: NextConfig = {
   pageExtensions: ["ts", "tsx", "md", "mdx", "js", "jsx"],
   reactStrictMode: true,
+  agentRules: false,
 };
 
 /** @type {import('rehype-pretty-code').Options} */
